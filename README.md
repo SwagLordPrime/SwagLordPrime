@@ -1,84 +1,83 @@
-<h1 align="center"><a href="https://swaglordprime.github.io"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="pictures/banner-phone-still.png"><source media="(max-width: 600px)" srcset="pictures/banner-phone.png"><source media="(prefers-reduced-motion: reduce)" srcset="pictures/banner-still.png"><img src="pictures/banner.png" width="100%" alt="SwagLordPrime. I direct AI agents to build things that work. A big black cat lies on a yellow television. See the whole site."></picture></a></h1>
+<p align="center"><a href="https://swaglordprime.github.io"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="pictures/wall-phone-still.png"><source media="(max-width: 600px)" srcset="pictures/wall-phone.png"><source media="(prefers-reduced-motion: reduce)" srcset="pictures/wall-still.png"><img src="pictures/wall.png" width="100%" alt="SWAG LORD PRIME: thirteen big letters, each on its own color, with a big black cat lying on the middle row. It opens the website."></picture></a></p>
 
-**I design AI systems and direct AI agents to build them.** I'm not a programmer. Claude Code and Codex write the code. I decide what gets built, and nothing counts as done until it passes its checks.
+**I design AI systems. AI agents write the code. Nothing goes live without my yes.**<br>
+The agents are Claude Code and Codex. [Open the website](https://swaglordprime.github.io).
 
-<a href="https://github.com/SwagLordPrime/scoria-game"><img src="pictures/tv-scoria.png" width="120" align="left" alt="An orange handheld with the skeleton King on its screen, rising out of lava."></a>
+<a href="https://github.com/SwagLordPrime/scoria-game"><img src="pictures/01-s.png" width="72" align="left" alt="S"></a>
 
-**[SCORIA](https://github.com/SwagLordPrime/scoria-game)**<br>
-A dark creature-collector RPG. **[Play it in your browser](https://swaglordprime.github.io/scoria/)**.
+**[SCORIA](https://github.com/SwagLordPrime/scoria-game)** · Playable<br>
+A creature-collector RPG you can [play right here](https://swaglordprime.github.io/scoria/).<br clear="left">
 
-<br clear="left">
+<a href="https://swaglordprime.github.io/#workbench"><img src="pictures/02-w.png" width="72" align="left" alt="W"></a>
 
-<a href="https://github.com/SwagLordPrime/common-room-showcase"><img src="pictures/tv-common-room.png" width="120" align="left" alt="A wooden television with three jobs on it. Two are ticked by a different face."></a>
+**[Up next](https://swaglordprime.github.io/#workbench)** · Being built<br>
+In the next SCORIA, the ground fights too.<br clear="left">
 
-**[Common Room](https://github.com/SwagLordPrime/common-room-showcase)**<br>
-A task board where one AI builds and a different one has to check it.
+<a href="https://github.com/SwagLordPrime/common-room-showcase"><img src="pictures/03-a.png" width="72" align="left" alt="A"></a>
 
-<br clear="left">
+**[Common Room](https://github.com/SwagLordPrime/common-room-showcase)** · Off for now<br>
+AI agents pick up jobs. A different agent has to check them.<br clear="left">
 
-<a href="https://github.com/SwagLordPrime/mylife-hub"><img src="pictures/tv-mylife-hub.png" width="120" align="left" alt="A blue bedside television with six apps, one of them a question mark. The cat lies on it."></a>
+<a href="https://swaglordprime.github.io/grimoire.html"><img src="pictures/04-g.png" width="72" align="left" alt="G"></a>
 
-**[MyLife Hub](https://github.com/SwagLordPrime/mylife-hub)**<br>
-A phone home screen that says NO READING when it doesn't know.
+**[GRIMOIRE](https://swaglordprime.github.io/grimoire.html)** · Being built<br>
+An investing app where no AI ever places a trade.<br clear="left">
 
-<br clear="left">
+<a href="https://github.com/SwagLordPrime/live-translator-widget"><picture><source media="(max-width: 600px)" srcset="pictures/05-l-phone.png"><img src="pictures/05-l.png" width="72" align="left" alt="L"></picture></a>
 
-<a href="https://github.com/SwagLordPrime/estate-memory"><img src="pictures/tv-estate-memory.png" width="120" align="left" alt="A round green television with two aerials. A magnifying glass is over one lit note."></a>
+**[Live Translator](https://github.com/SwagLordPrime/live-translator-widget)** · Free to copy<br>
+A phone widget that starts a live translation. Paste one message into your own Claude and it's yours.<br clear="left">
 
-**[Estate Memory](https://github.com/SwagLordPrime/estate-memory)**<br>
-One searchable memory for my AI tools. It names its source.
+<a href="https://github.com/SwagLordPrime/estate-memory"><img src="pictures/06-o.png" width="72" align="left" alt="O"></a>
 
-<br clear="left">
+**[Estate Memory](https://github.com/SwagLordPrime/estate-memory)** · Built<br>
+One searchable memory for my AI tools.<br clear="left">
 
-<a href="https://github.com/SwagLordPrime/live-translator-widget"><img src="pictures/tv-live-translator.png" width="120" align="left" alt="A phone with two speech bubbles: Hi! and Hola!"></a>
+<a href="https://swaglordprime.github.io/#vault"><img src="pictures/07-r.png" width="72" align="left" alt="R"></a>
 
-**[Live Translator](https://github.com/SwagLordPrime/live-translator-widget)**<br>
-A phone widget that starts a live translation. Paste one message into your own Claude and it's yours.
+**[The Vault](https://swaglordprime.github.io/#vault)** · In use<br>
+The home server my apps run on.<br clear="left">
 
-<br clear="left">
+<a href="https://github.com/SwagLordPrime/mylife-hub"><img src="pictures/08-d.png" width="72" align="left" alt="D"></a>
 
-<a href="https://swaglordprime.github.io/grimoire.html"><img src="pictures/tv-grimoire.png" width="120" align="left" alt="An arched red television. A green book in a judge's wig frowns out of it."></a>
+**[MyLife Hub](https://github.com/SwagLordPrime/mylife-hub)** · [Try it](https://swaglordprime.github.io/hub/)<br>
+A home screen that admits what it doesn't know.<br clear="left">
 
-**[GRIMOIRE](https://swaglordprime.github.io/grimoire.html)** (private)<br>
-An investing app that holds me to my own rules. No AI places a trade.
+<a href="https://swaglordprime.github.io/#proof"><img src="pictures/09-p.png" width="72" align="left" alt="P"></a>
 
-<br clear="left">
+**[Proof](https://swaglordprime.github.io/#proof)**<br>
+Four builds. Run the checks yourself.<br clear="left">
 
-<a href="https://swaglordprime.github.io/#workbench"><img src="pictures/tv-workbench.png" width="120" align="left" alt="A half-built television with a plaster on one corner. An orange robot smiles out of it."></a>
-
-**[On the bench now](https://swaglordprime.github.io/#workbench)**<br>
-What I'm building at the moment.
-
-<br clear="left">
-
-<a href="https://github.com/SwagLordPrime/SwagLordPrime/issues/new"><img src="pictures/tv-viewer-mail.png" width="120" align="left" alt="A red mailbox with its flag up. The cat looks out of it over a letter."></a>
-
-**Open to remote AI implementation and operations work.** [Leave me a message](https://github.com/SwagLordPrime/SwagLordPrime/issues/new). It's public, so leave private details out.
-
-<br clear="left">
-
-<p align="center"><a href="https://swaglordprime.github.io/scoria/"><img src="pictures/scoria.gif" width="556" alt="Fifteen seconds of SCORIA: a fight with the Barrow-King, a walk into tall grass, fighting and binding a moth, then an evolution."></a></p>
-
-<p align="center"><em>SCORIA is a finished turn-based prototype: seven maps, 20 creatures, one very large skeleton king.</em></p>
+<p align="center"><a href="https://swaglordprime.github.io/#proof"><picture><source media="(max-width: 600px)" srcset="pictures/proof-phone.png"><img src="pictures/proof.png" width="100%" alt="A flip board. SCORIA 10 of 10. Common Room 1,654 of 1,784. Estate Memory 42 of 42. MyLife Hub 35 of 35."></picture></a></p>
 
 <details>
-<summary><b>Bloopers: what went wrong</b></summary>
+<summary><b>What went wrong</b></summary>
 
-- **SCORIA:** winning a duel paid nothing, and every simulation passed. A live run in the browser caught it.
-- **Common Room:** "done" was taken as done. Now another agent checks.
-- **MyLife Hub:** it showed an app nobody had checked the same as one that was up. Now every screen shows the same mark.
-- **Estate Memory:** for four nights in October the index never finished. Correcting one setting fixed it.
-- **GRIMOIRE:** a second agent broke the code on purpose. 7 of 9 new tests didn't notice.
+- **SCORIA:** Winning a duel paid nothing. Every simulation passed. A live run in the browser caught it.
+- **Common Room:** The checking got bigger than the work. Now anything that can be undone gets one test run and one review.
+- **GRIMOIRE:** A second agent planted bugs to test the tests. All nine should have failed. Seven missed it.
+- **Estate Memory:** For four nights in October the index never finished. Correcting one setting fixed it.
+- **The Vault:** After a router change, the house and one app were using the same network addresses. The server's internet came and went for 17 days.
+- **MyLife Hub:** It showed an app nobody had checked the same as one that was up. Now every screen shows the same mark.
 
 </details>
 
-<details>
-<summary><b>How a build runs</b></summary>
+<a href="https://swaglordprime.github.io/#rules"><img src="pictures/10-r.png" width="72" align="left" alt="R"></a>
 
-1. **Plan.** An AI drafts it with me. I decide what ships and what would prove it.
-2. **Build.** Agents work on a branch. When the plan runs out, they stop and ask.
-3. **Check.** A second agent or a simulation tries to break it.
-4. **Decide.** Nothing goes live, public or near money without my yes.
-5. **Write it down.** What changed, what was skipped, what's unproven.
+**[House rules](https://swaglordprime.github.io/#rules)**<br>
+How a build runs, and which steps are mine.<br clear="left">
 
-</details>
+<a href="https://swaglordprime.github.io/#infomercial"><picture><source media="(max-width: 600px)" srcset="pictures/11-i-phone.png"><img src="pictures/11-i.png" width="72" align="left" alt="I"></picture></a>
+
+**[39 questions](https://swaglordprime.github.io/#infomercial)** · Private tool<br>
+I ask a document tool what I already know. It has to show its source.<br clear="left">
+
+<a href="https://github.com/SwagLordPrime/SwagLordPrime/issues/new"><picture><source media="(max-width: 600px)" srcset="pictures/12-m-phone.png"><img src="pictures/12-m.png" width="72" align="left" alt="M"></picture></a>
+
+**[Mail](https://github.com/SwagLordPrime/SwagLordPrime/issues/new)**<br>
+Open to remote AI implementation and operations work. [Leave me a message](https://github.com/SwagLordPrime/SwagLordPrime/issues/new). It's public, so leave private details out.<br clear="left">
+
+<a href="https://swaglordprime.github.io"><img src="pictures/13-e.png" width="72" align="left" alt="E"></a>
+
+**[Good night](https://swaglordprime.github.io)**<br>
+That was everything.<br clear="left">
