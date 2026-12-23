@@ -28,15 +28,15 @@ An investing app that holds me to my own rules. No AI can place a trade.<br clea
 **[Live Translator](https://github.com/SwagLordPrime/live-translator-widget)** · Free to copy<br>
 An iPhone widget that starts a live translation. Paste one message into your own Claude and it’s yours.<br clear="left">
 
-<a href="https://github.com/SwagLordPrime/estate-memory"><picture><source media="(max-width: 369px)" srcset="pictures/06-o-4-lines.png"><img src="pictures/06-o.png" width="72" align="left" alt="O"></picture></a>
+<a href="https://github.com/SwagLordPrime/estate-memory"><picture><source media="(max-width: 363px)" srcset="pictures/06-o-4-lines.png"><img src="pictures/06-o.png" width="72" align="left" alt="O"></picture></a>
 
 **[Estate Memory](https://github.com/SwagLordPrime/estate-memory)** · Built<br>
-One memory for all my AI tools. It names the file it read.<br clear="left">
+One memory for my AI tools. It names the file it read.<br clear="left">
 
-<a href="https://swaglordprime.github.io/#vault"><picture><source media="(max-width: 360px)" srcset="pictures/07-r-4-lines.png"><img src="pictures/07-r.png" width="72" align="left" alt="R"></picture></a>
+<a href="https://swaglordprime.github.io/#vault"><picture><source media="(max-width: 349px)" srcset="pictures/07-r-4-lines.png"><img src="pictures/07-r.png" width="72" align="left" alt="R"></picture></a>
 
 **[The Vault](https://swaglordprime.github.io/#vault)** · Private<br>
-The home server my apps run on. Nobody else gets in.<br clear="left">
+The home server my apps run on. Strangers stay out.<br clear="left">
 
 <a href="https://github.com/SwagLordPrime/mylife-hub"><picture><source media="(max-width: 350px)" srcset="pictures/08-d-4-lines.png"><img src="pictures/08-d.png" width="72" align="left" alt="D"></picture></a>
 
@@ -73,10 +73,10 @@ How a build runs, and which steps are mine.<br clear="left">
 **[39 questions](https://swaglordprime.github.io/#infomercial)** · Off for now<br>
 I quizzed an AI on long documents. I knew the answers.<br clear="left">
 
-<a href="https://github.com/SwagLordPrime/SwagLordPrime/issues/new"><picture><source media="(max-width: 384px)" srcset="pictures/12-m-6-lines.png"><source media="(min-width: 385px) and (max-width: 427px)" srcset="pictures/12-m-5-lines.png"><source media="(min-width: 428px) and (max-width: 580px)" srcset="pictures/12-m-4-lines.png"><source media="(min-width: 768px) and (max-width: 802px)" srcset="pictures/12-m-4-lines.png"><img src="pictures/12-m.png" width="72" align="left" alt="M"></picture></a>
+<a href="https://github.com/SwagLordPrime/SwagLordPrime/issues/new"><picture><source media="(max-width: 346px)" srcset="pictures/12-m-9-lines.png"><source media="(min-width: 347px) and (max-width: 385px)" srcset="pictures/12-m-8-lines.png"><source media="(min-width: 386px) and (max-width: 425px)" srcset="pictures/12-m-7-lines.png"><source media="(min-width: 426px) and (max-width: 505px)" srcset="pictures/12-m-6-lines.png"><source media="(min-width: 506px) and (max-width: 608px)" srcset="pictures/12-m-5-lines.png"><source media="(min-width: 609px) and (max-width: 767px)" srcset="pictures/12-m-4-lines.png"><source media="(min-width: 768px) and (max-width: 835px)" srcset="pictures/12-m-5-lines.png"><source media="(min-width: 836px) and (max-width: 1146px)" srcset="pictures/12-m-4-lines.png"><img src="pictures/12-m.png" width="72" align="left" alt="M"></picture></a>
 
 **[Mail](https://github.com/SwagLordPrime/SwagLordPrime/issues/new)**<br>
-Need an AI tool built, or kept running? I work remotely. [Leave me a message](https://github.com/SwagLordPrime/SwagLordPrime/issues/new). It’s public, so leave private details out.<br clear="left">
+Need an AI tool built, or kept running? I work remotely. It can be an assistant for your own documents, or a small tool for one job. [Leave me a message](https://github.com/SwagLordPrime/SwagLordPrime/issues/new). It’s public, so leave private details out.<br clear="left">
 
 <a href="https://swaglordprime.github.io/#sign-off"><img src="pictures/13-e.png" width="72" align="left" alt="E"></a>
 
