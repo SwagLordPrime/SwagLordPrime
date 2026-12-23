@@ -13,7 +13,7 @@ A creature-collector RPG you can [play right here](https://swaglordprime.github.
 **[Up next](https://swaglordprime.github.io/#workbench)** · Being built<br>
 In the next SCORIA, the ground fights too.<br clear="left">
 
-<a href="https://github.com/SwagLordPrime/common-room-showcase"><img src="pictures/03-a.png" width="72" align="left" alt="A"></a>
+<a href="https://github.com/SwagLordPrime/common-room-showcase"><picture><source media="(max-width: 380px)" srcset="pictures/03-a-4-lines.png"><img src="pictures/03-a.png" width="72" align="left" alt="A"></picture></a>
 
 **[Common Room](https://github.com/SwagLordPrime/common-room-showcase)** · Off for now<br>
 AI agents pick up jobs. A different agent has to check them.<br clear="left">
@@ -23,7 +23,7 @@ AI agents pick up jobs. A different agent has to check them.<br clear="left">
 **[GRIMOIRE](https://swaglordprime.github.io/grimoire.html)** · Being built<br>
 An investing app where no AI ever places a trade.<br clear="left">
 
-<a href="https://github.com/SwagLordPrime/live-translator-widget"><picture><source media="(max-width: 600px)" srcset="pictures/05-l-phone.png"><img src="pictures/05-l.png" width="72" align="left" alt="L"></picture></a>
+<a href="https://github.com/SwagLordPrime/live-translator-widget"><picture><source media="(max-width: 392px)" srcset="pictures/05-l-5-lines.png"><source media="(max-width: 500px)" srcset="pictures/05-l-4-lines.png"><img src="pictures/05-l.png" width="72" align="left" alt="L"></picture></a>
 
 **[Live Translator](https://github.com/SwagLordPrime/live-translator-widget)** · Free to copy<br>
 A phone widget that starts a live translation. Paste one message into your own Claude and it's yours.<br clear="left">
@@ -67,12 +67,12 @@ Four builds. Run the checks yourself.<br clear="left">
 **[House rules](https://swaglordprime.github.io/#rules)**<br>
 How a build runs, and which steps are mine.<br clear="left">
 
-<a href="https://swaglordprime.github.io/#infomercial"><picture><source media="(max-width: 600px)" srcset="pictures/11-i-phone.png"><img src="pictures/11-i.png" width="72" align="left" alt="I"></picture></a>
+<a href="https://swaglordprime.github.io/#infomercial"><picture><source media="(max-width: 400px)" srcset="pictures/11-i-4-lines.png"><img src="pictures/11-i.png" width="72" align="left" alt="I"></picture></a>
 
 **[39 questions](https://swaglordprime.github.io/#infomercial)** · Private tool<br>
 I ask a document tool what I already know. It has to show its source.<br clear="left">
 
-<a href="https://github.com/SwagLordPrime/SwagLordPrime/issues/new"><picture><source media="(max-width: 600px)" srcset="pictures/12-m-phone.png"><img src="pictures/12-m.png" width="72" align="left" alt="M"></picture></a>
+<a href="https://github.com/SwagLordPrime/SwagLordPrime/issues/new"><picture><source media="(max-width: 380px)" srcset="pictures/12-m-6-lines.png"><source media="(max-width: 416px)" srcset="pictures/12-m-5-lines.png"><source media="(max-width: 500px)" srcset="pictures/12-m-4-lines.png"><img src="pictures/12-m.png" width="72" align="left" alt="M"></picture></a>
 
 **[Mail](https://github.com/SwagLordPrime/SwagLordPrime/issues/new)**<br>
 Open to remote AI implementation and operations work. [Leave me a message](https://github.com/SwagLordPrime/SwagLordPrime/issues/new). It's public, so leave private details out.<br clear="left">
