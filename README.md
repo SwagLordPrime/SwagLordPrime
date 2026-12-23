@@ -3,10 +3,10 @@
 **I design AI systems. AI writes the code. Nothing goes live without my yes.**<br>
 The code comes from Claude Code and Codex. [Open the website](https://swaglordprime.github.io).
 
-<a href="https://github.com/SwagLordPrime/scoria-game"><picture><source media="(max-width: 353px)" srcset="pictures/01-s-4-lines.png"><img src="pictures/01-s.png" width="72" align="left" alt="S"></picture></a>
+<a href="https://github.com/SwagLordPrime/scoria-game"><picture><source media="(max-width: 368px)" srcset="pictures/01-s-4-lines.png"><img src="pictures/01-s.png" width="72" align="left" alt="S"></picture></a>
 
 **[SCORIA](https://github.com/SwagLordPrime/scoria-game)** · Playable<br>
-A monster-collecting game you can [play right here](https://swaglordprime.github.io/scoria/).<br clear="left">
+A monster-collecting game you can [play in your browser](https://swaglordprime.github.io/scoria/).<br clear="left">
 
 <a href="https://swaglordprime.github.io/#workbench"><picture><source media="(max-width: 377px)" srcset="pictures/02-w-5-lines.png"><source media="(min-width: 378px) and (max-width: 449px)" srcset="pictures/02-w-4-lines.png"><img src="pictures/02-w.png" width="72" align="left" alt="W"></picture></a>
 
@@ -58,7 +58,7 @@ How many tests pass. Any programmer can run them.<br clear="left">
 - **GRIMOIRE:** A second agent broke nine things on purpose, in a copy. Seven of the nine tests for them still said ok.
 - **Estate Memory:** For four nights in October it never finished reading my notes. One setting pointed at a folder it couldn’t open. Fixed.
 - **The Vault:** After a router change, the house and one app used the same network addresses. The server’s internet came and went for 17 days.
-- **MyLife Hub:** It showed an app nobody had checked the same as one that was up. Now an app nobody checked says NO READING on every screen.
+- **MyLife Hub:** An app nobody had checked looked the same as one that was up. Now it says NO READING on every screen.
 - **39 questions:** A later version, with a different search, got two wrong. I changed the search again in July and haven’t scored it since.
 
 </details>
