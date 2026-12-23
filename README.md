@@ -1,4 +1,4 @@
-<p align="center"><a href="https://swaglordprime.github.io"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="pictures/wall-phone-still.png"><source media="(max-width: 600px)" srcset="pictures/wall-phone.png"><source media="(prefers-reduced-motion: reduce)" srcset="pictures/wall-still.png"><img src="pictures/wall.png" width="100%" alt="SWAG LORD PRIME: thirteen big letters, each on its own color, with a big black cat lying on the middle row. It opens the website."></picture></a></p>
+<p align="center"><a href="https://swaglordprime.github.io"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="pictures/wall-phone-still.png"><source media="(max-width: 600px)" srcset="pictures/wall-phone.png"><source media="(prefers-reduced-motion: reduce)" srcset="pictures/wall-still.png"><img src="pictures/wall.png" width="100%" alt="SWAG LORD PRIME: thirteen big letters, each on its own color. A big black cat lies in front of them. It opens the website."></picture></a></p>
 
 **I design AI systems. AI agents write the code. Nothing goes live without my yes.**<br>
 The agents are Claude Code and Codex. [Open the website](https://swaglordprime.github.io).
@@ -72,10 +72,10 @@ How a build runs, and which steps are mine.<br clear="left">
 **[39 questions](https://swaglordprime.github.io/#infomercial)** · Off for now<br>
 I asked a document tool what I already knew. It had to show its source.<br clear="left">
 
-<a href="https://github.com/SwagLordPrime/SwagLordPrime/issues/new"><picture><source media="(max-width: 353px)" srcset="pictures/12-m-7-lines.png"><source media="(min-width: 354px) and (max-width: 400px)" srcset="pictures/12-m-6-lines.png"><source media="(min-width: 401px) and (max-width: 432px)" srcset="pictures/12-m-5-lines.png"><source media="(min-width: 433px) and (max-width: 580px)" srcset="pictures/12-m-4-lines.png"><source media="(min-width: 768px) and (max-width: 802px)" srcset="pictures/12-m-4-lines.png"><img src="pictures/12-m.png" width="72" align="left" alt="M"></picture></a>
+<a href="https://github.com/SwagLordPrime/SwagLordPrime/issues/new"><picture><source media="(max-width: 384px)" srcset="pictures/12-m-6-lines.png"><source media="(min-width: 385px) and (max-width: 427px)" srcset="pictures/12-m-5-lines.png"><source media="(min-width: 428px) and (max-width: 580px)" srcset="pictures/12-m-4-lines.png"><source media="(min-width: 768px) and (max-width: 802px)" srcset="pictures/12-m-4-lines.png"><img src="pictures/12-m.png" width="72" align="left" alt="M"></picture></a>
 
 **[Mail](https://github.com/SwagLordPrime/SwagLordPrime/issues/new)**<br>
-Open to remote AI implementation and operations work. [Leave me a message](https://github.com/SwagLordPrime/SwagLordPrime/issues/new). It’s public, so leave private details out.<br clear="left">
+Need an AI tool built, or kept running? I work remotely. [Leave me a message](https://github.com/SwagLordPrime/SwagLordPrime/issues/new). It’s public, so leave private details out.<br clear="left">
 
 <a href="https://swaglordprime.github.io"><img src="pictures/13-e.png" width="72" align="left" alt="E"></a>
 
