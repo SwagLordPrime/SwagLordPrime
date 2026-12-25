@@ -73,10 +73,10 @@ How a build runs, and which steps are mine.<br clear="left">
 **[39 questions](https://swaglordprime.github.io/#infomercial)** · Off for now<br>
 I quizzed an AI on long documents. I knew the answers.<br clear="left">
 
-<a href="https://github.com/SwagLordPrime/SwagLordPrime/issues/new"><picture><source media="(max-width: 346px)" srcset="pictures/12-m-9-lines.png"><source media="(min-width: 347px) and (max-width: 385px)" srcset="pictures/12-m-8-lines.png"><source media="(min-width: 386px) and (max-width: 425px)" srcset="pictures/12-m-7-lines.png"><source media="(min-width: 426px) and (max-width: 505px)" srcset="pictures/12-m-6-lines.png"><source media="(min-width: 506px) and (max-width: 608px)" srcset="pictures/12-m-5-lines.png"><source media="(min-width: 609px) and (max-width: 767px)" srcset="pictures/12-m-4-lines.png"><source media="(min-width: 768px) and (max-width: 835px)" srcset="pictures/12-m-5-lines.png"><source media="(min-width: 836px) and (max-width: 1146px)" srcset="pictures/12-m-4-lines.png"><img src="pictures/12-m.png" width="72" align="left" alt="M"></picture></a>
+<a href="mailto:banditlordprime@gmail.com"><picture><source media="(max-width: 422px)" srcset="pictures/12-m-7-lines.png"><source media="(min-width: 423px) and (max-width: 464px)" srcset="pictures/12-m-6-lines.png"><source media="(min-width: 465px) and (max-width: 548px)" srcset="pictures/12-m-5-lines.png"><source media="(min-width: 549px) and (max-width: 762px)" srcset="pictures/12-m-4-lines.png"><source media="(min-width: 768px) and (max-width: 1015px)" srcset="pictures/12-m-4-lines.png"><img src="pictures/12-m.png" width="72" align="left" alt="M"></picture></a>
 
-**[Mail](https://github.com/SwagLordPrime/SwagLordPrime/issues/new)**<br>
-Need an AI tool built, or kept running? I work remotely. It can be an assistant for your own documents, or a small tool for one job. [Leave me a message](https://github.com/SwagLordPrime/SwagLordPrime/issues/new). It’s public, so leave private details out.<br clear="left">
+**[Mail](mailto:banditlordprime@gmail.com)**<br>
+Need an AI tool built, or kept running? I work remotely. It can be an assistant for your own documents, or a small tool for one job. Write to [banditlordprime@gmail.com](mailto:banditlordprime@gmail.com).<br clear="left">
 
 <a href="https://swaglordprime.github.io/#sign-off"><img src="pictures/13-e.png" width="72" align="left" alt="E"></a>
 
